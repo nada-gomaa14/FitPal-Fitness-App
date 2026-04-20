@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fitnessapp.UHomeController">
+   <left>
+      <AnchorPane prefHeight="400.0" prefWidth="250.0" style="-fx-background-color: #3db289;" BorderPane.alignment="CENTER">
+         <children>
+            <Text fill="WHITE" layoutX="14.0" layoutY="286.0" strokeType="OUTSIDE" strokeWidth="0.0" text="WELCOME" wrappingWidth="200.6630859375">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="40.0" />
+               </font>
+            </Text>
+            <Text fill="WHITE" layoutX="14.0" layoutY="332.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TO FITPAL !" wrappingWidth="163.86328125">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="40.0" />
+               </font>
+            </Text>
+            <Button layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#logOut" style="-fx-background-color: white; -fx-background-radius: 10;" text="Log Out" />
+         </children>
+      </AnchorPane>
+   </left>
+   <right>
+      <AnchorPane prefHeight="400.0" prefWidth="350.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" layoutX="55.0" layoutY="25.0" prefHeight="350.0" prefWidth="241.0" spacing="40.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#switchToBMI" prefHeight="33.0" prefWidth="241.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="BMI" textFill="WHITE" />
+                  <Button mnemonicParsing="false" onAction="#switchToDailyInfo" prefHeight="33.0" prefWidth="241.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="Daily Info" textFill="WHITE" />
+                  <Button mnemonicParsing="false" onAction="#switchToNutrition" prefHeight="33.0" prefWidth="241.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="Nutrition" textFill="WHITE" />
+                  <Button mnemonicParsing="false" onAction="#switchToExercise" prefHeight="33.0" prefWidth="241.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="Exercise" textFill="WHITE" />
+                  <Button mnemonicParsing="false" onAction="#switchToFeedback" prefHeight="33.0" prefWidth="241.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="Feedback" textFill="WHITE" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </right>
+</BorderPane>

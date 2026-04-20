@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fitnessapp.BMIController">
+   <left>
+      <AnchorPane prefHeight="400.0" prefWidth="350.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" layoutX="84.0" layoutY="118.0" prefHeight="200.0" prefWidth="187.0" spacing="30.0">
+               <children>
+                  <VBox prefHeight="51.0" prefWidth="187.0" spacing="20.0">
+                     <children>
+                        <TextField fx:id="weight" promptText="   Enter weight (kg)" style="-fx-background-color: white; -fx-background-radius: 3;" />
+                        <TextField fx:id="height" promptText="   Enter height (cm)" style="-fx-background-color: white; -fx-background-radius: 3;" />
+                     </children>
+                  </VBox>
+                  <Button mnemonicParsing="false" onAction="#calculateBMI" prefHeight="33.0" prefWidth="186.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="Calculate BMI" textFill="WHITE" />
+               </children>
+            </VBox>
+            <Text layoutX="126.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BMI" textAlignment="CENTER" wrappingWidth="96.67578125">
+               <font>
+                  <Font name="Berlin Sans FB Demi Bold" size="50.0" />
+               </font>
+               <fill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.20392157137393951" green="0.3450980484485626" blue="0.6509804129600525" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.239215686917305" green="0.6980392336845398" blue="0.5372549295425415" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+            </Text>
+            <Button layoutX="14.0" layoutY="353.0" minHeight="-Infinity" minWidth="34.0" mnemonicParsing="false" onAction="#switchToHome" prefHeight="33.0" prefWidth="34.0" style="-fx-background-color: #3db289; -fx-background-radius: 10;" text="&lt;" />
+         </children>
+      </AnchorPane>
+   </left>
+   <right>
+      <AnchorPane prefHeight="400.0" prefWidth="287.0" style="-fx-background-color: #3db289;" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" layoutX="61.0" layoutY="128.0" prefHeight="145.0" prefWidth="165.0" spacing="40.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#switchToNutrition" prefHeight="33.0" prefWidth="165.0" style="-fx-background-color: white; -fx-background-radius: 10;" text="Nutrition" textFill="#3db289" />
+                  <Separator prefHeight="5.0" prefWidth="165.0" />
+                  <Button mnemonicParsing="false" onAction="#switchToExercise" prefHeight="33.0" prefWidth="165.0" style="-fx-background-color: white; -fx-background-radius: 10;" text="Exercise" textFill="#3db289" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </right>
+</BorderPane>

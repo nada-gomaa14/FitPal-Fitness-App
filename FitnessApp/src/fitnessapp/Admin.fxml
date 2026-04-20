@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fitnessapp.AdminController">
+   <left>
+      <AnchorPane prefHeight="400.0" prefWidth="250.0" style="-fx-background-color: #3458a6;" BorderPane.alignment="CENTER">
+         <children>
+            <Text fill="WHITE" layoutX="26.0" layoutY="309.0" strokeType="OUTSIDE" strokeWidth="0.0" text="ADMIN LOGIN" wrappingWidth="136.7109375">
+               <font>
+                  <Font size="40.0" />
+               </font>
+            </Text>
+         </children>
+      </AnchorPane>
+   </left>
+   <right>
+      <AnchorPane prefHeight="400.0" prefWidth="354.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" layoutX="55.0" layoutY="156.0" prefHeight="147.0" prefWidth="245.0" spacing="20.0">
+               <children>
+                  <TextField fx:id="username" promptText="   Enter username" style="-fx-background-radius: 3; -fx-background-color: white;" />
+                  <PasswordField fx:id="password" promptText="   Enter password" style="-fx-background-color: white; -fx-background-radius: 3;" />
+                  <Button mnemonicParsing="false" onAction="#login" prefHeight="33.0" prefWidth="116.0" style="-fx-background-color: #3458a6; -fx-background-radius: 10;" text="Login" textFill="WHITE" />
+               </children>
+            </VBox>
+            <Button layoutX="286.0" layoutY="353.0" minHeight="-Infinity" minWidth="34.0" mnemonicParsing="false" onAction="#back" prefHeight="33.0" prefWidth="34.0" style="-fx-background-color: #3458a6; -fx-background-radius: 10;" text="&lt;" />
+         </children>
+      </AnchorPane>
+   </right>
+</BorderPane>
